@@ -42,8 +42,8 @@
       <div class="hero__noise" aria-hidden="true"></div>
       <div class="hero__copy">
         <p class="eyebrow reveal">Модуль «Землеустройство и кадастр»</p>
-        <h1 id="hero-title" class="reveal">Кадастровая работа.<br><em>Внутри чертежа.</em></h1>
-        <p class="hero__lead reveal">SurvCivil помогает пройти путь от данных Росреестра до готовой землеустроительной документации прямо в Autodesk Civil 3D.</p>
+        <h1 id="hero-title" class="reveal">Разработка землеустроительной документации<br><em>для САПР Autodesk Civil 3d, Topomatic Robur, NanoCad</em></h1>
+        <p class="hero__lead reveal">плагин SurvCivil помогает разрабатывать землеустроительную документациию в различных САПР, инженером-проектировщиком, без участия специализированных организаций</p>
         <div class="hero__actions reveal">
           <a class="button button--dark" href="#capabilities">Изучить возможности <span>↓</span></a>
           <a class="text-link" href="#workflow">Посмотреть процесс <span>↗</span></a>
@@ -102,7 +102,7 @@
       </div>
 
       <div class="hero__meta reveal" aria-label="Краткие характеристики">
-        <div><span>Среда</span><strong>Autodesk Civil 3D</strong></div>
+        <div><span>Среда</span><strong>Autodesk Civil 3D, Topomatic Robur, NanoCAD</strong></div>
         <div><span>Формат</span><strong>Нативные DWG-объекты</strong></div>
         <div><span>Результат</span><strong>Чертежи + ведомости</strong></div>
       </div>
@@ -111,10 +111,10 @@
     <section class="intro section-pad" id="details">
       <div class="section-number reveal">01 / О модуле</div>
       <div class="intro__content">
-        <h2 class="reveal">Не отдельная система,<br>а <em>продолжение Civil 3D.</em></h2>
+        <h2 class="reveal">Не отдельная система,<br>а <em>продолжение вашей САПР</em></h2>
         <div class="intro__text reveal">
-          <p>SurvCivil встраивает землеустроительные инструменты в привычную CAD-среду. Основной объект — обычная полилиния: ее легко построить, проверить и отредактировать.</p>
-          <p>К геометрии добавляется семантика через Property Set Definition. Поэтому контур остается удобным объектом чертежа и одновременно хранит нужные кадастровые сведения.</p>
+          <p>SurvCivil встраивает инструментарий по разработке землеустроительной документации в привычную CAD-среду. Основной объект — обычная полилиния: ее легко построить, проверить и отредактировать.</p>
+          <p>К геометрии добавляется семантика которую можно прочитать в окне Свойства. Поэтому контур остается удобным объектом чертежа и одновременно хранит нужные кадастровые сведения.</p>
         </div>
       </div>
       <div class="fact-row reveal">
@@ -181,28 +181,28 @@
         <li class="workflow-step reveal">
           <span class="workflow-step__number">1</span>
           <span class="workflow-step__line"></span>
-          <div><span>Получить</span><h3>Импортируйте</h3><p>Загрузите кадастровый XML или таблицу координат.</p></div>
+          <div><span>Получить</span><h3>Импортируйте</h3><p>Загрузите кадастровый план территории или выписку в формате XML, каталог координат</p></div>
         </li>
         <li class="workflow-step reveal">
           <span class="workflow-step__number">2</span>
           <span class="workflow-step__line"></span>
-          <div><span>Сформировать</span><h3>Постройте</h3><p>Создайте участки автоматически или из выбранных контуров.</p></div>
+          <div><span>Сформировать</span><h3>Сформируйте участок</h3><p>Создайте участки автоматически или из выбранных контуров.</p></div>
         </li>
         <li class="workflow-step reveal">
           <span class="workflow-step__number">3</span>
           <span class="workflow-step__line"></span>
-          <div><span>Оформить</span><h3>Пронумеруйте</h3><p>Расставьте вершины с учетом контуров и внутренних островков.</p></div>
+          <div><span>Оформить</span><h3>Пронумеруйте вершины</h3><p>Пронумеруйте вершины участка с учетом его многоконтурности или внутреннего островка</p></div>
         </li>
         <li class="workflow-step reveal">
           <span class="workflow-step__number">4</span>
-          <div><span>Передать</span><h3>Выпустите</h3><p>Сформируйте нужные ведомости и файлы обмена.</p></div>
+          <div><span>Передать</span><h3>Выпустите</h3><p>Сформируйте нужные ведомости, готовые отчеты и файлы обмена (mid,mif,csv)</p></div>
         </li>
       </ol>
     </section>
 
     <section class="geometry section-pad" aria-label="Типы поддерживаемых участков">
       <div class="geometry__visual reveal">
-        <svg viewBox="0 0 640 530" role="img" aria-label="Одноконтурный, многоконтурный участок и участок с внутренним островком">
+        <svg viewBox="0 0 640 530" role="img" aria-label="Простой участок (один контур), многоконтурный участок (несколько контуров) и участок с внутренним островком ("дыркой")>
           <path class="geometry__grid" d="M0 88h640M0 176h640M0 264h640M0 352h640M0 440h640M106 0v530M212 0v530M318 0v530M424 0v530M530 0v530"/>
           <path class="geometry__shape geometry__shape--a" d="m77 99 184-50 93 106-34 141-188 38-85-100z"/>
           <path class="geometry__shape geometry__shape--b" d="m366 170 150-63 90 90-25 153-157 20-88-87z"/>
@@ -214,12 +214,12 @@
       </div>
       <div class="geometry__copy">
         <div class="section-number reveal">Геометрия без ограничений</div>
-        <h2 class="reveal">Участок устроен<br>так, как <em>устроена земля.</em></h2>
+        <h2 class="reveal">Проектируемый участок устроен<br>так, как <em>устроена структура землепользования в РФ</em></h2>
         <p class="reveal">Один контур, несколько раздельных контуров или внутренний островок — модуль учитывает структуру объекта при нумерации и подготовке отчетов.</p>
         <ul class="check-list reveal">
-          <li><span>01</span> Одноконтурные участки</li>
+          <li><span>01</span> Простые участки</li>
           <li><span>02</span> Многоконтурные участки</li>
-          <li><span>03</span> Внутренние островки</li>
+          <li><span>03</span> Участки содержащие внутренние островки</li>
         </ul>
       </div>
     </section>
